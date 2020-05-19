@@ -3,6 +3,7 @@
 ## The case
 
 1. __[Problem]()__
+1. __[User]()__
 1. __[Inspirations]()__
 1. __[Sketches]()__
 
