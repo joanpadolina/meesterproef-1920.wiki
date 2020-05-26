@@ -2,9 +2,9 @@
 
 ## The case
 
-1. __[Problem]()__
-1. __[User]()__
-1. __[Inspirations]()__
+1. __[Problem*]()__
+1. __[User*]()__
+1. __[Inspirations*]()__
 1. __[Sketches](https://github.com/joanpadolina/meesterproef-1920/wiki/Sketches)__
 
 ## With Client
@@ -13,20 +13,19 @@
 
 _iterations_
 1. __[Demo 1](https://github.com/joanpadolina/meesterproef-1920/wiki/Demo-1)__
-1. __[Demo 2]()__
-1. __[Demo 3]()__
+1. __[Demo 2*]()__
+1. __[Demo 3*]()__
 
 ## Work process
 
-1. __[API]()__
+1. __[API*]()__
 1. __[Tesseract OCR](https://github.com/joanpadolina/meesterproef-1920/wiki/Tesseract)__
-1. __[Image Processor]()__
-1. __[WAFS]()__
-1. __[Progressive web app]()__
-1. __[Browser technologies]()__
-1. __[Web design]()__
+1. __[WAFS*]()__
+1. __[Progressive web app*]()__
+1. __[Browser technologies*]()__
+1. __[Web design*]()__
 
-### __[🌴 Log]()__
-### __[🌱 Planning]()__
-## __[⭐ Reflection]()__
-## __[❤️ Client reflection]()__
+### __[🌴 Log*]()__
+### __[🌱 Planning*]()__
+## __[⭐ Reflection*]()__
+## __[❤️ Client reflection*]()__
