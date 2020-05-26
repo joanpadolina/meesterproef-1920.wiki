@@ -53,7 +53,7 @@ Here I write down some highlights of the day of work.
 ## 26 may 2020
 * Saw in [Squeezydoughs Demo](https://github.com/SqueezyDough/meesterproef-1920) the use of `node-tesseract-ocr` but failed to use this, Co-partner eventually got it working.
 * Tesseract can now be used without editing the picture
-* Worked on heroku deployment by installing buildpakkets, here to it failed, co-partner got it work from the terminal.
+* Worked on heroku deployment by installing buildpakkets, here to it failed, co-partner got it working trough the terminal.
 * Created new branch `feat-loadingstate` on the loading state after page load
 * Reviewed new search feature from the branch `feat-search`, working good
 * New document added, Program requirements
