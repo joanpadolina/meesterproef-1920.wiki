@@ -15,6 +15,7 @@ Here I write down some highlights of the day of work.
 ## 18 may 2020
 
 * [Meeting the client](https://github.com/joanpadolina/meesterproef-1920/wiki/Meeting-1)
+* Created new Google drive to work together
 * Wrote with co-partner a [debriefing](https://drive.google.com/drive/u/0/folders/1uuRSlA4AcF2u9DdFL1b4E3FIHklR_JOC)
 *  Added [user scenario](https://github.com/joanpadolina/meesterproef-1920/wiki/User-scenario)
 * Github collaboration started
