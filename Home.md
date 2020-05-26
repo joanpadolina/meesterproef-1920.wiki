@@ -5,4 +5,4 @@
 
 
 
-* = not yet available
+" * " = not yet available
