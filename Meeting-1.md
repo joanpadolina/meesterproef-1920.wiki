@@ -2,7 +2,7 @@
 
 # Introduction
 
-This case is given by Frank Warnaar who works at Voorhoede. It's an digital agency that invent smart ways to brows and internet through web. 
+This case is given by Frank Warnaar who works at Voorhoede. It's a digital agency that invent smart ways to brows and interact through web.  
 
 ## The Case
 
