@@ -1,3 +1,5 @@
+> 18 may 2020
+
 # Introduction
 
 This case is given by Frank Warnaar who works at Voorhoede. It's an digital agency that invent smart ways to brows and internet through web. 
