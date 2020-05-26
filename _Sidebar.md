@@ -19,7 +19,7 @@ _iterations_
 ## Work process
 
 1. __[API]()__
-1. __[Machine Learning OCR]()__
+1. __[Tesseract OCR](https://github.com/joanpadolina/meesterproef-1920/wiki/Tesseract)__
 1. __[Image Processor]()__
 1. __[WAFS]()__
 1. __[Progressive web app]()__
