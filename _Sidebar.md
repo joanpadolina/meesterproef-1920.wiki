@@ -7,17 +7,14 @@
 1. __[Inspirations]()__
 1. __[Sketches]()__
 
-## Meetings
+## With Client
 
 1. __[Meeting 1]()__
-1. __[Meeting 2]()__
-1. __[Meeting 3]()__
 
-## Iterations
-
-1. __[Sprint 1]()__
-1. __[Sprint 2]()__
-1. __[Sprint 3]()__
+_iterations_
+1. __[Demo 1]()__
+1. __[Demo 2]()__
+1. __[Demo 3]()__
 
 ## Work process
 
