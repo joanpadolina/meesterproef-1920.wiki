@@ -40,8 +40,8 @@ Here I write down some highlights of the day of work.
 
 ## 25 may 2020
 * [First Demo](https://github.com/joanpadolina/meesterproef-1920/wiki/Demo-1) showed to client
-* Began at 9:00 am, fell asleep at 12pm (sorry)
-* Looked at the feedback that was given
+* Began the day at 9:00 am, fell asleep at 12pm (sorry) after this it was a mess
+
 
 ## 26 may 2020
 * Saw in [Squeezydoughs Demo](https://github.com/SqueezyDough/meesterproef-1920) the use of `node-tesseract-ocr` but failed to use this, Co-partner eventually got it working.
