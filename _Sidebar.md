@@ -26,7 +26,7 @@ _iterations_
 1. __[Browser technologies]()__
 1. __[Web design]()__
 
-### __[Logboek]()__
-### __[Planning]()__
-## __[Reflection]()__
-## __[Client reflection]()__
+### __[🌴 Log]()__
+### __[🌱 Planning]()__
+## __[⭐ Reflection]()__
+## __[❤️ Client reflection]()__
