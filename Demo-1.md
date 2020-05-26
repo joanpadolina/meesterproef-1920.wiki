@@ -6,8 +6,7 @@ The first demo we could show to Frank was a working photo scan that fetches the 
 
 ## Show case
 
-[First design ]
-[Terminal photo's]
+![demo1](https://i.imgur.com/1TgYRSp.png)
 
 ## Conclusion
 
