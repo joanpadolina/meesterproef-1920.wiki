@@ -33,21 +33,31 @@ Here I write down some highlights of the day of work.
 
 ## 19 may 2020
 * Planning for the weekend
-* Made a list for each minor assignment and what we could do
+* Made a list for each minor rubric and what we could do
+* Created branch `feat-routing`, routed the server and functionalities are devided in modules
+
+## 20 may 2020
+* Data from text are now rendered 
+* Fetch api from image text are also fixed
+
 
 ## 21-22 may 2020
 * ascension days
 
 ## 25 may 2020
 * [First Demo](https://github.com/joanpadolina/meesterproef-1920/wiki/Demo-1) showed to client
+* Created branch `feat-partials`, ejs are now in partials with better names
 * Began the day at 9:00 am, fell asleep at 12pm (sorry) after this it was a mess
 
 
 ## 26 may 2020
 * Saw in [Squeezydoughs Demo](https://github.com/SqueezyDough/meesterproef-1920) the use of `node-tesseract-ocr` but failed to use this, Co-partner eventually got it working.
+* Tesseract can now be used without editing the picture
 * Worked on heroku deployment by installing buildpakkets, here to it failed, co-partner got it work from the terminal.
-* Worked on the loading state after page load
+* Created new branch `feat-loadingstate` on the loading state after page load
+* Reviewed new search feature from the branch `feat-search`, working good
 * New document added, Program requirements
+
 
 
 
