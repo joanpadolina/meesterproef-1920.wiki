@@ -59,6 +59,11 @@ Here I write down some highlights of the day of work.
 * Reviewed new search feature from the branch `feat-search`, working good
 * New document added, Program requirements
 
+## 27 may 2020
+* Meeting/coaching with Laurens
+* Asked about the best way to use Real Time Web > answer is by creating a data model for the user with recent search so at the next view they get their history
+* WAFS created an actor diagram and an interaction diagram
+* Rode motorcycle because good weather 🌞 
 
 
 
