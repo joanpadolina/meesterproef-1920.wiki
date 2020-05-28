@@ -65,6 +65,15 @@ Here I write down some highlights of the day of work.
 * WAFS created an actor diagram and an interaction diagram
 * Rode motorcycle because good weather 🌞 
 
+## 28 may 2020
+* Meeting with Vasilis and asked for some inspiration about the design of the app
+* Made a homepage for the app where user can choose between upload and search
+* Prevented content reflow on image
+* Scan image waiting for results loading-state
+* Image added on upload
+* Same page results instead of new page load
+* Some basic styling added for viewing 
+
 
 
 
