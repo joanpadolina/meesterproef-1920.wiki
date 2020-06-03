@@ -75,5 +75,19 @@ Here I write down some highlights of the day of work.
 * Some basic styling added for viewing 
 
 
+## 29 may 2020
+* Demo version two showcase to Frank
+* Overal feedback about the workflow
+* Focused on designing instead of technical stuff
+* Give faster result by staying in the same page instead of new page reload
+* Design consideration for better workflow
+* Consider adding live fetch by using the webcam
 
+## 2 june 2020
+* Started with Error handling
+* Camera live ocr 
+
+## 3 june 2020
+* Janno's feedback on how to handle errors works great
+* Error handling finished
 
