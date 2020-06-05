@@ -89,5 +89,11 @@ Here I write down some highlights of the day of work.
 
 ## 3 june 2020
 * Janno's feedback on how to handle errors works great
-* Error handling finished
+* Error handling first setup
 
+## 4 june 2020
+* Error handling work-in-progress
+
+## 5 june 2020
+* Demo 3 showcase
+* A bac
