@@ -14,7 +14,7 @@
 _iterations_
 1. __[Demo 1](https://github.com/joanpadolina/meesterproef-1920/wiki/Demo-1)__
 1. __[Demo 2](https://github.com/joanpadolina/meesterproef-1920/wiki/Demo-2)__
-1. __[Demo 3*]()__
+1. __[Demo 3](https://github.com/joanpadolina/meesterproef-1920/wiki/Demo-3)__
 
 ## Work process
 
