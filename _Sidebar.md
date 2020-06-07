@@ -3,8 +3,7 @@
 ## The case
 
 1. __[Problem*]()__
-1. __[User*]()__
-1. __[Inspirations*]()__
+1. __[Userscenario](https://github.com/joanpadolina/meesterproef-1920/wiki/User-scenario)__
 1. __[Sketches](https://github.com/joanpadolina/meesterproef-1920/wiki/Sketches)__
 
 ## With Client
