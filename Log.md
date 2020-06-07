@@ -96,4 +96,5 @@ Here I write down some highlights of the day of work.
 
 ## 5 june 2020
 * Demo 3 showcase
-* A bac
+* Further worked on error handling
+* Looked into better way of searching and matching string with api string
