@@ -20,6 +20,7 @@ _iterations_
 1. __[API*]()__
 1. __[Tesseract OCR](https://github.com/joanpadolina/meesterproef-1920/wiki/Tesseract)__
 1. __[WAFS*]()__
+1. __[CSS to the Rescue*]()__
 1. __[Progressive web app*]()__
 1. __[Browser technologies*]()__
 1. __[Web design*]()__
