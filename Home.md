@@ -1,4 +1,4 @@
-# Wikilious 
+# Wikilious :lollipop:
 
 ## Introductions
 This project is documented through the different levels of iterations and updates. Here you find some explanation en research about the case and what follows. The minor has set up a few key elements that should be considered while working on this project.
@@ -12,7 +12,7 @@ The iterations and meetings explained in this subject.
 ### 3. Work process
 Detailed on each proces during the project.
 
-## Rubric 
+## :eyeglasses: Rubric 
 > what did I bring from the courses to the end 
 ### Web App From Scratch
 Here I've learned to create an application using vanilla javascript and made a skeleton base for working with modules.
