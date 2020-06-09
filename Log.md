@@ -98,3 +98,10 @@ Here I write down some highlights of the day of work.
 * Demo 3 showcase
 * Further worked on error handling
 * Looked into better way of searching and matching string with api string
+
+## 8 june 2020
+* OCR can now recognize RVH RHV and EU for the registration number
+
+## 9 june 2020
+* Mobile styling and userflow added
+* Big styling update
