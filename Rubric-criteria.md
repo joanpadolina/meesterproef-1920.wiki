@@ -51,3 +51,6 @@ Here we focused on the biased part of web. __What if the internet is slow?__ Thi
 So how can we give information if the app gets broken down by user input?
 Because of the case it's important to stay trustable and comfortable. Create a way that the app cannot be broken and be on the lookout of potential mis-information. In this project there's some Error handling so user will get the right information. 
 
+## Conclusion
+
+If you think about it, each courses are brought together and formed a better workflow than before the minor. Even the tiniest things that occurred in the projects are there to be noticed. That's the whole purpose obviously, get in touch, get familiar and play a little to stop the code-mess in your head. Two course are not mentioned, Realtime web and browser technologies. But why did I think of them anyways? Because, low-key, I was thinking of how the application worked on different types of devices and also how can we save some data after users input? Maybe it's not gonna be implemented on the final prototype but I gave it a though and that `counts`.
