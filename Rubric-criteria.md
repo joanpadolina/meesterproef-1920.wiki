@@ -43,3 +43,11 @@ This was one of the hardest project during the Minor. Because you are invested i
 #### `WHY`
 On the webdesign Wiki, I've noticed that have a good documentation of the project can give you better insight on what happend. Going through the documentation gives you a better view on the progress you are making or not making. So you can tell if you have to work harder this week or just be happy with the changes your application has had.
 
+## Progressive web app
+> #### _Recap_
+> The application is render server sided with the though of giving content fast and easy even when there you internet available.
+
+Here we focused on the biased part of web. __What if the internet is slow?__ This gives you a moment to thing about what could happen `if`..
+So how can we give information if the app gets broken down by user input?
+Because of the case it's important to stay trustable and comfortable. Create a way that the app cannot be broken and be on the lookout of potential mis-information. In this project there's some Error handling so user will get the right information. 
+
