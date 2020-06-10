@@ -18,7 +18,7 @@ _iterations_
 
 1. __[FINAL DEMO*](https://github.com/joanpadolina/meesterproef-1920/wiki/Demo-4)__
 ## Work process
-1. __[Rubric]()__
+1. __[Rubric criteria](https://github.com/joanpadolina/meesterproef-1920/wiki/Rubric-criteria)__
 1. __[API*]()__
 1. __[Tesseract OCR](https://github.com/joanpadolina/meesterproef-1920/wiki/Tesseract)__
 1. __[WAFS*]()__
