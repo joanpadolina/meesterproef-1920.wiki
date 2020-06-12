@@ -14,7 +14,7 @@ Here I write down some highlights of the day of work.
 
 ## 18 may 2020
 
-* [Meeting the client](https://github.com/joanpadolina/meesterproef-1920/wiki/Meeting-1)
+* :star:[Meeting the client](https://github.com/joanpadolina/meesterproef-1920/wiki/Meeting-1)
 * Created new Google drive to work together
 * Wrote with co-partner a [debriefing](https://drive.google.com/drive/u/0/folders/1uuRSlA4AcF2u9DdFL1b4E3FIHklR_JOC)
 *  Added [user scenario](https://github.com/joanpadolina/meesterproef-1920/wiki/User-scenario)
@@ -46,7 +46,7 @@ Here I write down some highlights of the day of work.
 * ascension days
 
 ## 25 may 2020
-* [First Demo](https://github.com/joanpadolina/meesterproef-1920/wiki/Demo-1) showed to client
+* :star:[First Demo](https://github.com/joanpadolina/meesterproef-1920/wiki/Demo-1) showed to client
 * Created branch `feat-partials`, ejs are now in partials with better names
 * Began the day at 9:00 am, fell asleep at 12pm (sorry) after this it was a mess
 
@@ -76,7 +76,7 @@ Here I write down some highlights of the day of work.
 
 
 ## 29 may 2020
-* Demo version two showcase to Frank
+* :star:Demo version 2 showcase to Frank
 * Overal feedback about the workflow
 * Focused on designing instead of technical stuff
 * Give faster result by staying in the same page instead of new page reload
@@ -95,13 +95,26 @@ Here I write down some highlights of the day of work.
 * Error handling work-in-progress
 
 ## 5 june 2020
-* Demo 3 showcase
+* :star:Demo 3 showcase
 * Further worked on error handling
 * Looked into better way of searching and matching string with api string
 
 ## 8 june 2020
-* OCR can now recognize RVH RHV and EU for the registration number
+* OCR can now recognise RVH RHV and EU for the registration number
 
 ## 9 june 2020
-* Mobile styling and userflow added
+* Mobile styling and user flow added
 * Big styling update
+
+## 10 june 2020
+* Styling update on mobile
+
+## 11 june 2020
+* Feedback from vasilis on the styling an buttons
+* Create a better flow from upload to result
+
+* Converted css to scss
+* Styling added on result page
+
+## 12 june 2020
+* :star:Demo view 4
