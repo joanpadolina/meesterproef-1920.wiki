@@ -1,5 +1,20 @@
 # Introduction
 
-## What did I use in this project.
 
-## Why did I choose this from the Rubric
+```css
+| Meesterproef
+     |-- README.md
+     |-- server.js
+         |-- src/
+              |--scss
+         |-- public/
+              |--css
+              |--js
+              |--assets
+         |-- routes
+         |-- modules
+         |-- views/
+              |--partials
+              |--pages
+
+```
