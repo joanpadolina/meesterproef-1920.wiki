@@ -19,11 +19,11 @@ _iterations_
 
 ## Work process
 1. 🤓 __[Rubric criteria](https://github.com/joanpadolina/meesterproef-1920/wiki/Rubric-criteria)__
-1. __[API*]()__
-1. __[Tesseract OCR](https://github.com/joanpadolina/meesterproef-1920/wiki/Tesseract)__
 1. __[WAFS](https://github.com/joanpadolina/meesterproef-1920/wiki/WAFS)__
 1. __[CSS to the Rescue*](https://github.com/joanpadolina/meesterproef-1920/wiki/CSS)__
 1. __[Web design*]()__
+1. __[Error handling*]()__
+1. __[Tesseract OCR](https://github.com/joanpadolina/meesterproef-1920/wiki/Tesseract)__
 
 ### __[🌴 Log*]()__
 ### __[🌱 Planning*]()__
