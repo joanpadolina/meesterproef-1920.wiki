@@ -118,3 +118,15 @@ Here I write down some highlights of the day of work.
 
 ## 12 june 2020
 * :star:Demo view 4
+
+## 15 june 2020
+* Added desktop styling on index
+* Error handling part 2
+
+## 16 june 2020
+* Error handling 2 update
+* Added desktop styling on upload
+* Added desktop styling on resultspage
+
+## 17 june 2020
+
