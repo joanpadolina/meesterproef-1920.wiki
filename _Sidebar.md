@@ -25,7 +25,7 @@ _iterations_
 1. __[Error handling](https://github.com/joanpadolina/meesterproef-1920/wiki/Error-scenarios)__
 1. __[Tesseract OCR](https://github.com/joanpadolina/meesterproef-1920/wiki/Tesseract)__
 
-### __[🌴 Log*]()__
+### __[🌴 Log](https://github.com/joanpadolina/meesterproef-1920/wiki/Log)__
 ### __[🌱 Planning*]()__
 ## __[⭐ Reflection*]()__
 ## __[❤️ Client reflection*]()__
