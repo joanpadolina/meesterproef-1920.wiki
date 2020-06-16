@@ -1,6 +1,6 @@
 # Introduction
 
-After following the courses and building/learning new stuff in the world of `Frontend development` what did I personally remembered the past months. Because the intensity of the minor most of the content are new which gives you some basics to begin a career. For the last project it's time to test out the new skills I've learned and why I implemented these into the project.
+After following the courses and building/learning new stuff in the world of `Frontend development` what did I personally remembered the past months? Because the intensity of the minor most of the content are new which gives you some basics to begin a career. For the last project it's time to test out the new skills I've learned and why I implemented these into the project.
 
 ## Web-app from Scratch
 
