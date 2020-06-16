@@ -50,3 +50,6 @@ module.exports = async (req,res) => {
 
 }
 ```
+
+## Diagrams
+![diagrams](https://imgur.com/2evwatj.png)
