@@ -1,7 +1,51 @@
 # Introduction
+This project is based on user that uses sensitive information. Because we are searching up medicine and adding to the correct data from API, buggy-ness can give the user a bad experience with the application. Therefore bugs and errors are not desirable. 
 
-## Normal photo scan
+## Which errors are we handling?
 
-## A photo without text
+To find out what to repair before we know what is broken, we had to break the app a lot.
+* Normal picture without text
+* Pictures with quotes
+* Normal medicine data
 
-## A photo with text 
+Soon we found out that tesseract will try and search for text in pictures and eventually stops searching if nothing is found. On pictures we saw that, it still had a length of 4 or less which indicates only the information about the picture. These are the original name, which image type and some more. So easy fix would be:
+
+```js
+if(text.length <= 4) do stuff
+```
+
+But we need data so a better way to hook this up is connecting it with data that is or hasn't been fetched.
+
+```js
+ if (!meds[0] || !meds[0].id) do more stuff
+```
+
+We are constantly looking for a way to get data fast and true to searched. So after scanning the text, we wanted data. Here we choose to clean it up before sending it to the client. 
+The scanned text has go through some verification to move to the next step:
+1. RVG recognition
+1. Text comparison rating
+
+First RVG, this is important because the medicine box often has a registration number. This way we can get data faster and don't need to go search in all of the text.
+With `Regex` we can find the specific string with the rest of the registration.
+```js
+ const regex = /(rvg \d+(\.\d)*)|(eu \d+(\.\d)*)| (rvh \d+(\.\d)*)/gi
+```
+
+Second text rating, here we use npm `string-simmilarity` to compare two string with each other. The packages gives us the closest or even the `bestMatch`.
+
+Full code:
+```js
+    if (medicine.rating >= 0.4) {
+        const medicineData = medicines.filter(meds => {
+            return meds.name == medicine.target
+        })
+        return medicineData
+    }
+    if (rvgResults) {
+        const rvgData = medicines.filter(meds => meds.registrationNumber.includes(rvgResults[1]))
+        return rvgData
+    }
+```
+
+## Conclusion
+This a short way of showing the thought during the project. Error handling is hard concept because, you don't want to break your app. But it is worse when it breaks when looking up some medicine. Thinking about how to safely use the app and what to do when things break is a fun experiment and can result in better user flow and gives more meaning of the application.
