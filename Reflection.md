@@ -46,3 +46,8 @@ The more happend each week the less you remember. So practicing to document afte
 
 ### Github workflow
 Alright this might be the hardest one to learn, and frankly I still don't fully understand the concept when to merge and pull safely. We just dove in and freestyled our way through the project. But this gave me a good sense of how working with someone else was.
+
+
+# So did I grow as a `Developer` ?
+
+Yep.
