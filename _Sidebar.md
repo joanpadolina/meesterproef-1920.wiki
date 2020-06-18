@@ -14,12 +14,12 @@ _iterations_
 1. __[Demo 2](https://github.com/joanpadolina/meesterproef-1920/wiki/Demo-2)__
 1. __[Demo 3](https://github.com/joanpadolina/meesterproef-1920/wiki/Demo-3)__
 1. __[Demo 4](https://github.com/joanpadolina/meesterproef-1920/wiki/Demo-4)__
-1. ✅ __[FINAL DEMO*](https://github.com/joanpadolina/meesterproef-1920/wiki/Final-demo)__
+1. ✅ __[FINAL DEMO](https://github.com/joanpadolina/meesterproef-1920/wiki/Final-demo)__
 
 ## Work process
 1. 🤓 __[Rubric criteria](https://github.com/joanpadolina/meesterproef-1920/wiki/Rubric-criteria)__
-1. __[WAFS*](https://github.com/joanpadolina/meesterproef-1920/wiki/WAFS)__
-1. __[CSS to the Rescue*](https://github.com/joanpadolina/meesterproef-1920/wiki/CSS)__
+1. __[WAFS](https://github.com/joanpadolina/meesterproef-1920/wiki/WAFS)__
+1. __[CSS to the Rescue](https://github.com/joanpadolina/meesterproef-1920/wiki/CSS)__
 1. __WebDesign__ // This documentation is based on webdesign
 1. __[Error handling](https://github.com/joanpadolina/meesterproef-1920/wiki/Error-scenarios)__
 1. __[Tesseract OCR](https://github.com/joanpadolina/meesterproef-1920/wiki/Tesseract)__
