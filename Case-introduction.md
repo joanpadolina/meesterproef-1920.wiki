@@ -1,0 +1,5 @@
+# The problem
+People who uses medicine of look up some information. We all know that a prescription can be long and bold. Everything just fits tightly within the border. So how can the user have a better and faster way retrieving this information
+
+# User scenario
+Lilly recently went to the pharmacy to get her medicine against her headache. She has been having migraines the past couple of months and isn't able to work. After receiving her medication she want to know some detail about the medicine. She is for a fact allergic to flour and doesn't know if flour is in the medicine. She opens up the prescription and searched for the substances. But because of her migraine she couldn't read it for long. Now Lilly is hesitant to take in the medicine. Lilly only wants to know what kind of active substances are used in the pills and to know if it's safe for her to start treatment.
