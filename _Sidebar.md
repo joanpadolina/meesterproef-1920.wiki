@@ -26,4 +26,4 @@ _iterations_
 
 ### __[🌴 Log](https://github.com/joanpadolina/meesterproef-1920/wiki/Log)__
 ## __[⭐ Reflection](https://github.com/joanpadolina/meesterproef-1920/wiki/Reflection)__
-## __[❤️ Client reflection*](https://github.com/joanpadolina/meesterproef-1920/wiki/Client-reflection)__
+## __[❤️ Client reflection](https://github.com/joanpadolina/meesterproef-1920/wiki/Client-reflection)__
