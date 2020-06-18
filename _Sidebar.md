@@ -26,6 +26,5 @@ _iterations_
 1. __[Tesseract OCR](https://github.com/joanpadolina/meesterproef-1920/wiki/Tesseract)__
 
 ### __[🌴 Log](https://github.com/joanpadolina/meesterproef-1920/wiki/Log)__
-### __[🌱 Planning*]()__
 ## __[⭐ Reflection*]()__
 ## __[❤️ Client reflection*](https://github.com/joanpadolina/meesterproef-1920/wiki/Client-reflection)__
