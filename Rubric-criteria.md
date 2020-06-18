@@ -15,11 +15,13 @@ It also helps find bugs or errors a lot faster. Depending on the structure, it's
 
 
 ### Diagrams
-Oh I hate this so much. But *dammnn* why are you so helpful. Diagrams, in this case an Actor and Interaction diagrams are a way of visualising your application and showing the flow of your code. Without going through the code or app, you basically need to know what the app does by both the diagrams.
+Oh I hate this so much. But *dammnn* why are you so helpful. Diagrams, in this case an Actor and Interaction diagrams are a way of visualising your application and showing the flow of your code. Without going through the code or app, you basically need to know what the app does on both diagrams.
 
 #### `WHY?`
 
 Also this has to do with teamwork. If both parties have discussed the case after the briefing you think you both are on the same level? __WRONG!__ It's difficult to know if you're on the same page together, it may seem like it but you're never sure. The diagrams can make sure you know what you guys are dealing with together. By making a diagram and discussing if that interaction is supposed to be there, gives you a better sense of which direction you guys want to go.
+
+### [See my map and routing structure](https://github.com/joanpadolina/meesterproef-1920/wiki/CSS)
 
 ## CSS-to-the-Rescue
 
@@ -32,6 +34,8 @@ Okay, I basically never used css like this other than basic styling. A door just
 
 #### `WHY`
 When I need a simple animation, I always would grab photoshop and start creating each keyframes. Well, not today. I wanted to combine the things I've learned in CSS and bring this forward to the project. Even though I'm still using javascript for some interaction, it's the styling that counts. Before CSS-to-the-rescue I wast not sure what you could do with CSS. That was all blanco and there was no visualisation of the power of css. So it helped a lot to build designs from scratch.
+
+### [See animations here](https://github.com/joanpadolina/meesterproef-1920/wiki/CSS)
 
 ## Web design
 
