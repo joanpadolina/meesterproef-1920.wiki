@@ -129,4 +129,12 @@ Here I write down some highlights of the day of work.
 * Added desktop styling on resultspage
 
 ## 17 june 2020
+* Styling updates mini changes
+* Design rational finishing touches
 
+## 18 june 2020
+Last viewing with the client
+went create read about his review [here](https://github.com/joanpadolina/meesterproef-1920/wiki/Client-reflection)
+
+## 19 june 2020
+Presenting for the last time 
