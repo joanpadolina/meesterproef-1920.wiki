@@ -47,5 +47,45 @@ Full code:
     }
 ```
 
+## Try and Catch?
+
+Somehow some error handling was not doing what it's supposed to do. I came across this problem when an element is not existing yet. At some point it will bug the crap out of the error handling giving us an error 
+
+`
+UnhandledPromiseRejectionWarning: Unhandled promise rejection. This error originated either by throwing inside of an async function without a catch block, or by rejecting a promise which was not handled with .catch().
+`
+
+Here I learned that `if statements` where not enough. So I tried and catch the if statements.
+```js
+ try {
+            // add new medicine id to history
+            if (!req.session.medicineScans) {
+                req.session.medicineScans = []
+                req.session.medicineScans.push(meds[0].id)
+                res.render('pages/scan', {
+                    text: text,
+                    meds: meds[0],
+                    image: req.file.filename
+                })
+            } else {
+                req.session.medicineScans.push(meds[0].id)
+                res.render('pages/scan', {
+                    text: text,
+                    meds: meds[0],
+                    image: req.file.filename
+                })
+            }
+        } catch {
+            console.log(meds)
+            if (!meds[0] || !meds[0].id) {
+                res.render('pages/scan', {
+                    text: text,
+                    image: req.file.filename
+                })
+            }
+        }
+```
+A little workaround, it's actually the same code but instead of else as final it's inside a catch. This somehow works with super magical reason I cannot explain. It's probably a secret. The endpoint is a no buggy error handling and it actually catches the error well.
+
 ## Conclusion
 This a short way of showing the thought during the project. Error handling is hard concept because, you don't want to break your app. But it is worse when it breaks when looking up some medicine. Thinking about how to safely use the app and what to do when things break is a fun experiment and can result in better user flow and gives more meaning of the application.
