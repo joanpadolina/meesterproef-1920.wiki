@@ -31,7 +31,4 @@ I will be working on:
 * Iterations on designs and update
 * Get the essential informations through the design
 
-
-
-
-" * " = not yet available
+## Read the full [Rubric Criteria](https://github.com/joanpadolina/meesterproef-1920/wiki/Rubric-criteria)
