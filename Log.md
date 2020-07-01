@@ -2,6 +2,15 @@
 
 Here I write down some highlights of the day of work. 
 
+|             |   maandag   |   dinsdag   |   woensdag    |   donderdag   |   vrijdag   |
+| ----------  | ----------  |  -----------  | ------------  | ----------- | ----------- |
+| sprint 0 `week 21`   | `9:30` <br> meeting kickoff case & vragen |  `9:30` <br> Debrief case inleveren op slack  |   |   |   |
+| sprint 1 `week 22`  | `9:00` <br> Eerste demo  |   |   |   | `10:00` <br> Tweede Demo  |
+| sprint 2 `week 23`  |   |   |   |   | `10:00` <br> Derde Demo   |
+| sprint 3 `week 24`  |   |   |   |   | `10:00` <br> Vierde Demo   |
+| sprint 3 `week 24`  |   |   |   | :star: __Demo Final__  |   |
+
+
 ## 12 may 2020
 
 * Tesseract.js installed
